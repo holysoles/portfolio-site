@@ -1,4 +1,4 @@
-phony: run, run_dev
+phony: run, run_dev, patch
 
 run_dev:
 	TESTING="true" \
@@ -7,3 +7,7 @@ run_dev:
 
 run:
 	uv run flask run
+
+patch:
+	uv lock --upgrade
+
